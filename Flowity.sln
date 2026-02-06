@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D724AD38-9CC6-477D-98C2-BDB688D1546A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{774816DC-C9A7-4F6E-8DDB-9860847B579B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flowity.Domain", "Flowity.Domain\Flowity.Domain.csproj", "{73A9791C-A017-4C0F-B0FA-89A34053E79E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{73A9791C-A017-4C0F-B0FA-89A34053E79E} = {774816DC-C9A7-4F6E-8DDB-9860847B579B}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73A9791C-A017-4C0F-B0FA-89A34053E79E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73A9791C-A017-4C0F-B0FA-89A34053E79E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73A9791C-A017-4C0F-B0FA-89A34053E79E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73A9791C-A017-4C0F-B0FA-89A34053E79E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
