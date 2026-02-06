@@ -1,30 +1,33 @@
 using Flowity.Domain.Abstractions;
+using Flowity.Domain.Common.ValueObjects;
 
 namespace Flowity.Domain.Organizations;
 
 public sealed class Organization : Entity
 {
-    // public Organization(
-    //     string name,
-    //     string? description,
-    //     string slug, 
-    //     string phone,
-    //     string? email, 
-    //     string address,
-    //     bool isActive,
-    //     DateTimeOffset createdAt, 
-    //     DateTimeOffset updatedAt)
-    // {
-    //     Name = name;
-    //     Description = description;
-    //     Slug = slug;
-    //     Phone = phone;
-    //     Email = email;
-    //     Address = address;
-    //     IsActive = isActive;
-    //     CreatedAt = createdAt;
-    //     UpdatedAt = updatedAt;
-    // }
+    public Organization(
+        Guid id,
+        Name name,
+        Description? description,
+        Slug slug, 
+        Phone phone,
+        Email? email, 
+        Address address,
+        bool isActive,
+        DateTimeOffset createdAt, 
+        DateTimeOffset updatedAt)
+        : base(id)
+    {
+        Name = name;
+        Description = description;
+        Slug = slug;
+        Phone = phone;
+        Email = email;
+        Address = address;
+        IsActive = isActive;
+        CreatedAt = createdAt;
+        UpdatedAt = updatedAt;
+    }
 
     public Organization(Guid id) : base(id)
     {

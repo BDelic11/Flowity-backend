@@ -2,6 +2,7 @@ namespace Flowity.Domain.Common;
 
 public record Currency
 {
+    internal static readonly Currency None = new("");
     public static readonly Currency Usd = new("USD");
     public static readonly Currency Chf = new("CHF");
     public static readonly Currency Eur = new("EUR");
