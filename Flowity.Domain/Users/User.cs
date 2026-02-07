@@ -8,6 +8,7 @@ public sealed class User : Entity
 {
     public User(
         Guid id,
+        Guid organizationId,
         UserRole role,
         FirstName firstName, 
         LastName lastName, 
@@ -18,6 +19,7 @@ public sealed class User : Entity
         DateTimeOffset createdAt,
         DateTimeOffset updatedAt) : base(id)
     {
+        OrganizationId = organizationId;
         Role = role;
         FirstName = firstName;
         LastName = lastName;
@@ -28,7 +30,7 @@ public sealed class User : Entity
         CreatedAt = createdAt;
         UpdatedAt = updatedAt;
     } 
-    
+    public Guid OrganizationId { get; private set; }
     public UserRole Role { get; private set; }
 
     public FirstName FirstName { get; private set; }
@@ -46,6 +48,7 @@ public sealed class User : Entity
     
     // Factory for creating user
     public static User Create(
+        Guid organizationId,
         UserRole role,
         FirstName firstName,
         LastName lastName, 
@@ -59,6 +62,7 @@ public sealed class User : Entity
     {
         var user = new User(
             Guid.NewGuid(), 
+            organizationId,
             role,
             firstName,
             lastName,
@@ -73,6 +77,6 @@ public sealed class User : Entity
         // publish event
         user.RaiseDomainEvent(new UserCreatedDomainEvent(user.Id));
     
-            return user;
+        return user;
     }
 }
